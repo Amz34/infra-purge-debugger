@@ -373,6 +373,9 @@ def map_venv_references(
         search_dirs = [
             "/home/ubuntu/ops/scripts",
             "/home/ubuntu/ops/bin",
+            "/home/ubuntu/ops/filesearch",
+            "/home/ubuntu/ops/docgen",
+            "/home/ubuntu/.local/bin",
             "/home/ubuntu/.config/systemd/user",
             "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra",
         ]
@@ -392,7 +395,7 @@ def map_venv_references(
         for match in VENV_REF_PATTERN.findall(cron_proc.stdout):
             refs.setdefault(match, set()).add("crontab")
 
-    # Scan text files only (skip binary files cleanly)
+    # Scan text files and symlinks (skip binary files cleanly)
     text_exts = {".py", ".sh", ".service", ".timer", ".json", ".yaml", ".yml", ".md", ""}
     for sdir in search_dirs:
         base = Path(sdir).expanduser()
@@ -402,6 +405,13 @@ def map_venv_references(
             dirnames[:] = [d for d in sorted(dirnames) if d not in SKIP_DIRS]
             for fname in sorted(filenames):
                 fpath = Path(dirpath) / fname
+                if fpath.is_symlink():
+                    try:
+                        sym_target = os.readlink(fpath)
+                        for match in VENV_REF_PATTERN.findall(str(sym_target)):
+                            refs.setdefault(match, set()).add(str(fpath))
+                    except OSError:
+                        pass
                 if fpath.suffix not in text_exts:
                     continue
                 try:
