@@ -1,6 +1,6 @@
 [build-system]
-requires = ["setuptools>=68.0"]
-build-backend = "setuptools.build_meta"
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
 
 [project]
 name = "infra-purge-debugger"
@@ -14,8 +14,8 @@ dependencies = []
 [project.scripts]
 infra-purge-debugger = "infra_purge_debugger.cli:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
+[tool.hatch.build.targets.wheel]
+packages = ["src/infra_purge_debugger"]
 
 [tool.ruff]
 line-length = 100

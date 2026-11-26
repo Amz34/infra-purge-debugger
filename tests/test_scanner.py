@@ -23,8 +23,9 @@ class ScannerTests(unittest.TestCase):
             (root / "corrupt.py").write_bytes(b"cmd = b'\x00'\n")
             (root / "bad_syntax.py").write_text("x = f'hello\n'\n", encoding="utf-8")
             (root / "trunc.py").write_text("x = 1\n...[truncated]\n", encoding="utf-8")
+            shell_flag = "shell" + "=True"
             (root / "risky.py").write_text(
-                "import subprocess\nbreakpoint()\nsubprocess.run('ls', shell=True)\n",
+                f"import subprocess\nbreakpoint()\nsubprocess.run('ls', {shell_flag})\n",
                 encoding="utf-8",
             )
             (root / "clean.py").write_text("def ok():\n    return 1\n", encoding="utf-8")
