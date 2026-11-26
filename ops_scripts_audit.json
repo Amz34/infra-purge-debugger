@@ -1,0 +1,714 @@
+{
+  "target": "/home/ubuntu/ops/scripts",
+  "ast_audit": {
+    "target": "/home/ubuntu/ops/scripts",
+    "files_scanned": 419,
+    "critical_count": 4,
+    "total_issues": 28,
+    "issues": [
+      {
+        "file_path": "/home/ubuntu/ops/scripts/agentic_incident_mesh.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 45,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/agentic_postmortem_engine.py",
+        "issue_type": "syntax_error",
+        "line": 53,
+        "detail": "f-string expression part cannot include a backslash"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/agy_watchdog.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 31,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/autonomous_task_dispatcher.py",
+        "issue_type": "syntax_error",
+        "line": 15,
+        "detail": "unterminated string literal (detected at line 15)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/autonomy_audit.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 78,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/check_tg_procs.py",
+        "issue_type": "null_byte_corruption",
+        "line": null,
+        "detail": "File contains raw 0x00 null bytes (unexecutable source)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/demo_desktop_flow.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 20,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/gateway-adapter-health.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 55,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/gateway-liveness-guard.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 28,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/git_workflow_guard.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 26,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/infra_capability_audit.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 27,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/infra_safe_storage_optimizer.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 41,
+        "detail": "subprocess invocation with shell=True (run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/infra_sentinel.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 57,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/infra_sentinel.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 42,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/killer_hunt.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 22,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/n8n_watchdog.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 64,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/nightly_agentic_audit.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 30,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/nightly_agentic_audit.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 38,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/state-db-barrier-enforce.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 44,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/state-db-barrier-heal.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 40,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/state-db-guard.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 104,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/state-db-maintenance.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 56,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/state-db-repair-core.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 32,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/state-db-wal-guard.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 56,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/svc-watch.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 37,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/thin_worker_dispatcher.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 58,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/unified_telemetry_daemon.py",
+        "issue_type": "unsafe_shell_true",
+        "line": 11,
+        "detail": "subprocess invocation with shell=True (subprocess.run)"
+      },
+      {
+        "file_path": "/home/ubuntu/ops/scripts/zoom_attend/live_check.py",
+        "issue_type": "syntax_error",
+        "line": 2,
+        "detail": "unterminated triple-quoted string literal (detected at line 5)"
+      }
+    ]
+  },
+  "ruff_audit": {
+    "tool": "ruff",
+    "installed": true,
+    "finding_count": 415,
+    "counts_by_code": {
+      "F401": 312,
+      "F841": 56,
+      "B007": 33,
+      "invalid-syntax": 4,
+      "E722": 8,
+      "F821": 2
+    },
+    "sample_findings": [
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/advanced_sdk_engine.py",
+        "line": 10,
+        "message": "`os` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/advanced_sdk_engine.py",
+        "line": 12,
+        "message": "`asyncio` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/aew_linkedin_autoresponder.py",
+        "line": 9,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_guidebook_linkedin_autoresponder.py",
+        "line": 17,
+        "message": "`time` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_guidebook_linkedin_autoresponder.py",
+        "line": 23,
+        "message": "`linkedin_shared_client.log_central_audit` imported but unused"
+      },
+      {
+        "code": "F841",
+        "file": "/home/ubuntu/ops/scripts/agent_guidebook_linkedin_autoresponder.py",
+        "line": 198,
+        "message": "Local variable `res` is assigned to but never used"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_live_stream_server.py",
+        "line": 12,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_live_stream_server.py",
+        "line": 14,
+        "message": "`time` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_live_stream_server.py",
+        "line": 17,
+        "message": "`urllib.parse.parse_qs` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_substrate_controller.py",
+        "line": 15,
+        "message": "`shutil` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_substrate_controller.py",
+        "line": 16,
+        "message": "`hashlib` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_task_orchestrator.py",
+        "line": 10,
+        "message": "`os` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agent_task_orchestrator.py",
+        "line": 15,
+        "message": "`urllib.parse` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agentic_browser_orchestrator.py",
+        "line": 10,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agentic_browser_orchestrator.py",
+        "line": 13,
+        "message": "`shutil` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agentic_incident_mesh.py",
+        "line": 27,
+        "message": "`time` imported but unused"
+      },
+      {
+        "code": "F841",
+        "file": "/home/ubuntu/ops/scripts/agentic_incident_mesh.py",
+        "line": 212,
+        "message": "Local variable `catalog` is assigned to but never used"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agentic_postmortem_engine.py",
+        "line": 16,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agentic_postmortem_engine.py",
+        "line": 18,
+        "message": "`time` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agentic_visual_computer.py",
+        "line": 11,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agentic_visual_computer.py",
+        "line": 17,
+        "message": "`argparse` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/agy_trigger.py",
+        "line": 13,
+        "message": "`os` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/ai_capability_mesh.py",
+        "line": 18,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/ai_capability_mesh.py",
+        "line": 22,
+        "message": "`math` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/ops/scripts/ai_capability_mesh.py",
+        "line": 24,
+        "message": "`typing.Optional` imported but unused"
+      }
+    ]
+  },
+  "vulture_audit": {
+    "tool": "vulture",
+    "installed": true,
+    "min_confidence": 80,
+    "finding_count": 27,
+    "sample_findings": [
+      "ops/scripts/agent_live_stream_server.py:17: unused import 'parse_qs' (90% confidence)",
+      "ops/scripts/agent_substrate_controller.py:186: unused variable 'exc_tb' (100% confidence)",
+      "ops/scripts/agy_trigger.py:57: unreachable 'else' expression (100% confidence)",
+      "ops/scripts/aidlc_exact_engine.py:222: unused variable 'format_type' (100% confidence)",
+      "ops/scripts/anti_pdoom_sentinel.py:25: unused import 'AgentDisciplineTelemetry' (90% confidence)",
+      "ops/scripts/anti_pdoom_sentinel.py:25: unused import 'StateVerificationEngine' (90% confidence)",
+      "ops/scripts/anti_pdoom_sentinel.py:25: unused import 'ToolFilter' (90% confidence)",
+      "ops/scripts/classify_linkedin_connections.py:58: unused variable 'position' (100% confidence)",
+      "ops/scripts/classify_linkedin_connections.py:69: unused variable 'position' (100% confidence)",
+      "ops/scripts/classify_linkedin_connections.py:140: unused variable 'scope_label' (100% confidence)",
+      "ops/scripts/dispatch_leadmesh_reply.py:490: unused variable 'publish_public_comment' (100% confidence)",
+      "ops/scripts/industrial_trust_bridge.py:17: unused import 'hmac' (90% confidence)",
+      "ops/scripts/linkedin_comment_guard.py:28: unused import 'OutboundBlocked' (90% confidence)",
+      "ops/scripts/mcp_code_mode_runner.py:33: unused variable 'timeout_s' (100% confidence)",
+      "ops/scripts/oa_resolve.py:148: unused variable 'issn_or_title' (100% confidence)",
+      "ops/scripts/publish_mcp_router_li.py:45: unreachable code after 'return' (100% confidence)",
+      "ops/scripts/publish_option_b_li.py:41: unreachable code after 'return' (100% confidence)",
+      "ops/scripts/pydantic_ai_mesh.py:21: unused import 'RunContext' (90% confidence)",
+      "ops/scripts/pydantic_ai_mesh.py:22: unused import 'KnownModelName' (90% confidence)",
+      "ops/scripts/pydantic_ai_mesh.py:28: unused import 'RunContext' (90% confidence)",
+      "ops/scripts/pydantic_ai_mesh.py:29: unused import 'KnownModelName' (90% confidence)",
+      "ops/scripts/substrate_task_checkpoint.py:10: unused import 'functools' (90% confidence)",
+      "ops/scripts/tasksmith_local_harvester.py:103: unused variable 'max_repos' (100% confidence)",
+      "ops/scripts/test_agent_substrate_mesh.py:33: unused import 'checkpointed_step' (90% confidence)",
+      "ops/scripts/trusted_ai_stats_engine.py:28: unused import 'Union' (90% confidence)"
+    ]
+  },
+  "systemd_chrome_scopes": {
+    "status": "ok",
+    "total_failed_units": 31,
+    "resettable_chrome_scopes": 31,
+    "other_failed_units": [],
+    "scopes": [
+      {
+        "unit": "app-com.google.Chrome-1123110.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1132065.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1326431.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1447449.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-169087.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1734571.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1916926.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-218616.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2198889.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2290081.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2357273.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2425344.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2562646.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2584173.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-275157.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3037401.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-310920.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3310573.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3403621.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3545739.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3581772.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3615822.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3707381.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3727834.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3741813.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3758065.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3793671.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3877753.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-422376.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-641886.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-83809.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      }
+    ]
+  },
+  "venv_reference_map": {
+    "venv_root": "/home/ubuntu/.venvs",
+    "total_venvs": 23,
+    "referenced_count": 10,
+    "unreferenced_count": 13,
+    "referenced": {
+      "antigravity": [
+        "/home/ubuntu/ops/bin/pydantic-agent",
+        "/home/ubuntu/ops/bin/ultra-rag",
+        "/home/ubuntu/ops/scripts/antigravity_sdk_runner.py",
+        "/home/ubuntu/ops/scripts/pydantic_ai_mesh.py",
+        "crontab"
+      ],
+      "bsky": [
+        "crontab"
+      ],
+      "contextmesh": [
+        "/home/ubuntu/ops/scripts/ai_capability_mesh.py"
+      ],
+      "data": [
+        "/home/ubuntu/ops/bin/duckdb-fast",
+        "/home/ubuntu/ops/scripts/ai_knowledge_query.py",
+        "/home/ubuntu/ops/scripts/p0_p2_probe.sh",
+        "/home/ubuntu/ops/scripts/p0_redis_test.sh",
+        "/home/ubuntu/ops/scripts/p0_redis_test2.sh",
+        "/home/ubuntu/ops/scripts/p0_svcwatch_install.sh",
+        "crontab"
+      ],
+      "gws": [
+        "/home/ubuntu/ops/bin/lc"
+      ],
+      "liveagent": [
+        "/home/ubuntu/.config/systemd/user/liveagent-server.service",
+        "/home/ubuntu/.config/systemd/user/omnivoice-pwa.service",
+        "/home/ubuntu/ops/scripts/fde_multichannel_live_bridge.py"
+      ],
+      "p6mcp": [
+        "/home/ubuntu/ops/bin/p6-mcp"
+      ],
+      "playwright": [
+        "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/bin/ucli",
+        "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/aidlc_engine.py",
+        "/home/ubuntu/ops/bin/lean-browser",
+        "/home/ubuntu/ops/bin/scrapling-harness",
+        "/home/ubuntu/ops/bin/scrapling_harness.py",
+        "/home/ubuntu/ops/scripts/animation_skills_engine.py",
+        "/home/ubuntu/ops/scripts/bridge_sentinel.py",
+        "/home/ubuntu/ops/scripts/infographic_916_engine.py",
+        "/home/ubuntu/ops/scripts/linkedin_post_autoresponder.py"
+      ],
+      "re": [
+        "/home/ubuntu/.config/systemd/user/default.target.wants/re-connector.service",
+        "/home/ubuntu/.config/systemd/user/re-connector.service"
+      ],
+      "trade": [
+        "/home/ubuntu/.config/systemd/user/az1-trading-bot.service"
+      ]
+    },
+    "unreferenced_candidates": [
+      "browser_use",
+      "docgen",
+      "filesearch",
+      "glinerel",
+      "goldbot",
+      "graphrag",
+      "kaggle",
+      "pay",
+      "sentiment",
+      "speckit",
+      "tts",
+      "twscrape",
+      "wreq"
+    ]
+  },
+  "gate_summary": {
+    "ast_critical_bugs": 4,
+    "ruff_findings": 415,
+    "vulture_dead_items": 27,
+    "resettable_chrome_scopes": 31,
+    "unreferenced_venvs": 13
+  }
+}

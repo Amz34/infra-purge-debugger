@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Debug Script via debugpy",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "justMyCode": false
+    },
+    {
+      "name": "Python: Attach to Running Process (DAP)",
+      "type": "debugpy",
+      "request": "attach",
+      "connect": {
+        "host": "<TARGET_HOST>",
+        "port": 5678
+      },
+      "justMyCode": false
+    },
+    {
+      "name": "Node.js: Inspect Attach",
+      "type": "node",
+      "request": "attach",
+      "port": 9229,
+      "restart": true,
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Infra Purge Debugger: Audit Mode",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "infra_purge_debugger.cli",
+      "args": ["audit", "--target", "${workspaceFolder}"],
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src"
+      }
+    }
+  ]
+}

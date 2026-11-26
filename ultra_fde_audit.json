@@ -1,0 +1,403 @@
+{
+  "target": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra",
+  "ast_audit": {
+    "target": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra",
+    "files_scanned": 8,
+    "critical_count": 0,
+    "total_issues": 0,
+    "issues": []
+  },
+  "ruff_audit": {
+    "tool": "ruff",
+    "installed": true,
+    "finding_count": 6,
+    "counts_by_code": {
+      "F841": 1,
+      "F401": 5
+    },
+    "sample_findings": [
+      {
+        "code": "F841",
+        "file": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/aidlc_engine.py",
+        "line": 217,
+        "message": "Local variable `profile` is assigned to but never used"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/browser_engine.py",
+        "line": 8,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/ca_engine.py",
+        "line": 9,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/egm_engine.py",
+        "line": 8,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/qa_engine.py",
+        "line": 8,
+        "message": "`sys` imported but unused"
+      },
+      {
+        "code": "F401",
+        "file": "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/rea_engine.py",
+        "line": 8,
+        "message": "`sys` imported but unused"
+      }
+    ]
+  },
+  "vulture_audit": {
+    "tool": "vulture",
+    "installed": true,
+    "min_confidence": 80,
+    "finding_count": 1,
+    "sample_findings": [
+      "agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/ca_engine.py:13: unused variable 'comp_type' (100% confidence)"
+    ]
+  },
+  "systemd_chrome_scopes": {
+    "status": "ok",
+    "total_failed_units": 31,
+    "resettable_chrome_scopes": 31,
+    "other_failed_units": [],
+    "scopes": [
+      {
+        "unit": "app-com.google.Chrome-1123110.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1132065.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1326431.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1447449.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-169087.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1734571.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-1916926.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-218616.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2198889.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2290081.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2357273.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2425344.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2562646.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-2584173.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-275157.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3037401.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-310920.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3310573.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3403621.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3545739.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3581772.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3615822.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3707381.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3727834.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3741813.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3758065.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3793671.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-3877753.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-422376.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-641886.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "resources",
+        "transient": "yes",
+        "safe_to_reset": true
+      },
+      {
+        "unit": "app-com.google.Chrome-83809.scope",
+        "main_pid": "",
+        "sub_state": "failed",
+        "result": "success",
+        "transient": "yes",
+        "safe_to_reset": true
+      }
+    ]
+  },
+  "venv_reference_map": {
+    "venv_root": "/home/ubuntu/.venvs",
+    "total_venvs": 23,
+    "referenced_count": 10,
+    "unreferenced_count": 13,
+    "referenced": {
+      "antigravity": [
+        "/home/ubuntu/ops/bin/pydantic-agent",
+        "/home/ubuntu/ops/bin/ultra-rag",
+        "/home/ubuntu/ops/scripts/antigravity_sdk_runner.py",
+        "/home/ubuntu/ops/scripts/pydantic_ai_mesh.py",
+        "crontab"
+      ],
+      "bsky": [
+        "crontab"
+      ],
+      "contextmesh": [
+        "/home/ubuntu/ops/scripts/ai_capability_mesh.py"
+      ],
+      "data": [
+        "/home/ubuntu/ops/bin/duckdb-fast",
+        "/home/ubuntu/ops/scripts/ai_knowledge_query.py",
+        "/home/ubuntu/ops/scripts/p0_p2_probe.sh",
+        "/home/ubuntu/ops/scripts/p0_redis_test.sh",
+        "/home/ubuntu/ops/scripts/p0_redis_test2.sh",
+        "/home/ubuntu/ops/scripts/p0_svcwatch_install.sh",
+        "crontab"
+      ],
+      "gws": [
+        "/home/ubuntu/ops/bin/lc"
+      ],
+      "liveagent": [
+        "/home/ubuntu/.config/systemd/user/liveagent-server.service",
+        "/home/ubuntu/.config/systemd/user/omnivoice-pwa.service",
+        "/home/ubuntu/ops/scripts/fde_multichannel_live_bridge.py"
+      ],
+      "p6mcp": [
+        "/home/ubuntu/ops/bin/p6-mcp"
+      ],
+      "playwright": [
+        "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/bin/ucli",
+        "/home/ubuntu/agy-argon-home/.gemini/antigravity-cli/scratch/ultra-fde-infra/modules/aidlc_engine.py",
+        "/home/ubuntu/ops/bin/lean-browser",
+        "/home/ubuntu/ops/bin/scrapling-harness",
+        "/home/ubuntu/ops/bin/scrapling_harness.py",
+        "/home/ubuntu/ops/scripts/animation_skills_engine.py",
+        "/home/ubuntu/ops/scripts/bridge_sentinel.py",
+        "/home/ubuntu/ops/scripts/infographic_916_engine.py",
+        "/home/ubuntu/ops/scripts/linkedin_post_autoresponder.py"
+      ],
+      "re": [
+        "/home/ubuntu/.config/systemd/user/default.target.wants/re-connector.service",
+        "/home/ubuntu/.config/systemd/user/re-connector.service"
+      ],
+      "trade": [
+        "/home/ubuntu/.config/systemd/user/az1-trading-bot.service"
+      ]
+    },
+    "unreferenced_candidates": [
+      "browser_use",
+      "docgen",
+      "filesearch",
+      "glinerel",
+      "goldbot",
+      "graphrag",
+      "kaggle",
+      "pay",
+      "sentiment",
+      "speckit",
+      "tts",
+      "twscrape",
+      "wreq"
+    ]
+  },
+  "gate_summary": {
+    "ast_critical_bugs": 0,
+    "ruff_findings": 6,
+    "vulture_dead_items": 1,
+    "resettable_chrome_scopes": 31,
+    "unreferenced_venvs": 13
+  }
+}
