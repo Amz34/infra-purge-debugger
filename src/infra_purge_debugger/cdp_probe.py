@@ -41,9 +41,16 @@ async def _run_cdp_probe(url: str, chrome_path: str, timeout_ms: int) -> dict[st
     page_errors: list[str] = []
     failed_requests: list[dict[str, Any]] = []
 
-    env = dict(os.environ)
-    # Prevent transient systemd user scope leakage from headless launches.
-    env["CHROME_DESKTOP"] = ""
+    # Least-privilege allowlist prevents token leakage and transient Chrome scopes.
+    env = {
+        "PATH": os.getenv("PATH", "/usr/local/bin:/usr/bin:/bin"),
+        "HOME": os.getenv("HOME", "/tmp"),
+        "CHROME_DESKTOP": "",
+    }
+    for opt_key in ("XDG_RUNTIME_DIR", "DBUS_SESSION_BUS_ADDRESS"):
+        opt_val = os.getenv(opt_key)
+        if opt_val:
+            env[opt_key] = opt_val
 
     async with async_playwright() as pw:
         browser = await pw.chromium.launch(

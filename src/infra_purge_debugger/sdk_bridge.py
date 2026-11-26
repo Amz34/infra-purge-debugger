@@ -8,6 +8,17 @@ from pathlib import Path
 from typing import Any
 
 
+def _has_package(pkg_name: str) -> bool:
+    try:
+        if importlib.util.find_spec(pkg_name) is not None:
+            return True
+    except (ImportError, ValueError, AttributeError):
+        pass
+    if pkg_name == "debugpy":
+        return shutil.which("debugpy") is not None
+    return False
+
+
 def detect_runtime_capabilities() -> dict[str, Any]:
     """Inspect installed CLI, SDK, MCP, and browser debugging components."""
     binaries = [
@@ -32,8 +43,8 @@ def detect_runtime_capabilities() -> dict[str, Any]:
         "cli_tools": {k: {"installed": v is not None, "path": v} for k, v in cli_status.items()},
         "sdks": {
             "antigravity_venv_present": antigravity_py.exists(),
-            "debugpy_in_current_env": importlib.util.find_spec("debugpy") is not None,
-            "playwright_in_current_env": importlib.util.find_spec("playwright") is not None,
+            "debugpy_in_current_env": _has_package("debugpy"),
+            "playwright_in_current_env": _has_package("playwright"),
         },
         "chrome_binary": Path("/usr/bin/google-chrome").exists(),
     }
