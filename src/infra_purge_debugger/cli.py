@@ -41,7 +41,7 @@ def main(argv: list[str] | None = None) -> int:
     p_cdp.add_argument("--timeout-ms", type=int, default=20000, help="Navigation timeout in ms")
 
     p_venvs = sub.add_parser("map-venvs", help="Map virtualenv callers across infra scripts")
-    p_venvs.add_argument("--venv-root", default="/home/ubuntu/.venvs", help="Virtualenv root path")
+    p_venvs.add_argument("--venv-root", default=str(Path.home() / ".venvs"), help="Virtualenv root path")
 
     sub.add_parser("capabilities", help="Report installed debugger CLI, SDK, and browser stack")
     sub.add_parser("ide-config", help="Print IDE DAP and zero-telemetry MCP wiring configs")

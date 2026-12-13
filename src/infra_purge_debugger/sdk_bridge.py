@@ -38,11 +38,15 @@ def detect_runtime_capabilities() -> dict[str, Any]:
     ]
     cli_status = {name: shutil.which(name) for name in binaries}
 
-    antigravity_py = Path("/home/ubuntu/.venvs/antigravity/bin/python3")
+    antigravity_py = Path.home() / ".venvs/antigravity/bin/python3"
+    try:
+        antigravity_present = antigravity_py.exists()
+    except OSError:
+        antigravity_present = False
     return {
         "cli_tools": {k: {"installed": v is not None, "path": v} for k, v in cli_status.items()},
         "sdks": {
-            "antigravity_venv_present": antigravity_py.exists(),
+            "antigravity_venv_present": antigravity_present,
             "debugpy_in_current_env": _has_package("debugpy"),
             "playwright_in_current_env": _has_package("playwright"),
         },

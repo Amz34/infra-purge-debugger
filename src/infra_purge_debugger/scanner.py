@@ -360,14 +360,17 @@ def reset_exited_chrome_scopes(dry_run: bool = True) -> dict[str, Any]:
 
 
 def map_venv_references(
-    venv_root: str | Path = "/home/ubuntu/.venvs",
+    venv_root: str | Path | None = None,
     search_dirs: list[str | Path] | None = None,
 ) -> dict[str, Any]:
     """Map every Python virtual environment against live scripts, systemd units, and crontab."""
-    vroot = Path(venv_root).expanduser()
-    existing_venvs = (
-        sorted(p.name for p in vroot.iterdir() if p.is_dir()) if vroot.exists() else []
-    )
+    vroot = Path(venv_root).expanduser() if venv_root is not None else (Path.home() / ".venvs")
+    try:
+        existing_venvs = (
+            sorted(p.name for p in vroot.iterdir() if p.is_dir()) if vroot.exists() else []
+        )
+    except OSError:
+        existing_venvs = []
 
     if search_dirs is None:
         search_dirs = [
@@ -399,7 +402,10 @@ def map_venv_references(
     text_exts = {".py", ".sh", ".service", ".timer", ".json", ".yaml", ".yml", ".md", ""}
     for sdir in search_dirs:
         base = Path(sdir).expanduser()
-        if not base.exists():
+        try:
+            if not base.exists():
+                continue
+        except OSError:
             continue
         for dirpath, dirnames, filenames in os.walk(base):
             dirnames[:] = [d for d in sorted(dirnames) if d not in SKIP_DIRS]
